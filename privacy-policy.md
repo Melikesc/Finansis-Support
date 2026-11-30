@@ -1,57 +1,61 @@
 # Privacy Policy – Finansis
 
-Last updated: 2026-01-01
+Last updated: 2026-11-30
 
-This Privacy Policy applies to the Finansis mobile application ("Finansis" or the "App") provided by the Service Provider as a free service and intended for use "AS IS".
+This Privacy Policy explains how your information is handled when you use the Finansis mobile application ("Application").
 
-## 1) Information Collection and Use
+### **Data Stored Locally on Your Device**
 
-### Data you enter in the App
-Finansis allows you to enter financial and personal information such as:
-- Card holder name (if you choose to store it)
-- Notes and identifiers you create inside the app (e.g., UUIDs)
-- Financial data you add (e.g., balances, currency, bank name, masked card numbers/last4, transaction notes)
+The Application does not require an account or sign-in. By default, financial data you enter or import stays locally on your own device:
 
-**This data is stored locally on your device and is not transmitted to our servers.**
+* Credit card records (cardholder name, bank name, last 4 digits, statement and due dates, payment amounts)
+* House payments and recurring payment schedules
+* Portfolio holdings, transactions, and monthly spending limit
+* Card statement spending breakdowns (stored on your device with file protection)
+* Notification, language, appearance, and app lock preferences
 
-### Automatically collected information
-Finansis uses third-party services for analytics and crash reporting to improve stability and performance. These services may collect limited technical information such as:
-- Device and OS information
-- App performance data and diagnostic logs
-- Crash reports and related technical identifiers
+Face ID, Touch ID, and passcode authentication for the app lock are handled entirely on your device by iOS; biometric data is never accessed or transmitted externally. Payment reminders are scheduled strictly as local notifications on your device.
 
-Finansis does **not** collect precise location data.
+The Application does not collect location data, provide location-based recommendations, send marketing or promotional messages, or collect usage analytics or crash reporting data (Analytics / Crashlytics).
 
-## 2) Third-Party Services
-Finansis uses:
-- Google Analytics for Firebase: https://firebase.google.com/support/privacy
-- Firebase Crashlytics: https://firebase.google.com/support/privacy
+### **Smart PDF Analysis and Sharing with Google Gemini**
 
-These services have their own privacy policies describing how they handle data.
+When you import a credit card statement or invoice PDF (inside the app or through the Share Extension) and choose automatic extraction, the **Smart PDF Analysis** feature is used.
 
-## 3) Sharing of Information
-We do not sell, rent, or share your personal information with third parties for advertising purposes.
+This feature works only with your **explicit permission**. When you grant permission, your entire selected PDF file (which may contain personal and financial information such as cardholder name, bank or provider details, last 4 digits, amounts, dates, and transaction or invoice lines) is transmitted through **Firebase Cloud Functions** to **Google Gemini** to extract payment details and, when needed, categorize your spending.
 
-We may share limited information only:
-- with service providers (Firebase) for analytics and crash reporting, and/or
-- if required by law.
+If you do not grant permission, your PDF files do not leave your device and you can continue adding your entries manually.
 
-## 4) Opt-Out
-You can stop all collection of information by uninstalling the App.
+### **On-Device Analysis**
 
-## 5) Data Retention
-Data you enter remains on your device until you delete it within the app or uninstall the app.
-Diagnostic/analytics data retention is governed by the third-party providers’ policies.
+On supported devices, spending categorization with Apple Intelligence and rule-based categorization run entirely on your device without sending your spending data externally.
 
-## 6) Children’s Privacy
-The App is not intended for children under the age of 13. We do not knowingly collect personal information from children.
+### **Exchange Rates**
 
-## 7) Security
-We take reasonable measures to safeguard information. However, no method of electronic storage is 100% secure.
+A third-party exchange rate service is used to retrieve current exchange rates. Your personal or financial records are not shared in these requests.
 
-## 8) Changes to This Policy
-We may update this Privacy Policy from time to time. Updates will be posted on this page with a revised “Last updated” date.
+### **Third-Party Services**
 
-## 9) Contact Us
-If you have questions about this Privacy Policy, contact:
-finansisapp@gmail.com
+Within the scope described above, the Application communicates only with the following third-party services:
+
+* [Google Privacy Policy (Google Gemini)](https://policies.google.com/privacy) — For processing PDF files shared solely with your explicit permission
+* [Firebase Privacy and Security (Firebase Cloud Functions)](https://firebase.google.com/support/privacy) — For relaying PDF data shared with your explicit permission to Google Gemini
+* Exchange Rate Service — For retrieving daily exchange rates (no personal or financial records are shared)
+
+Each third-party provider is governed by its own privacy policy and data handling terms.
+
+### **Revoking Permission and Deleting Your Data**
+
+* **Revoking Permission:** You can revoke Smart PDF Analysis permission at any time by turning off **Settings → AI & Privacy → Smart PDF Analysis**. Once disabled, no PDF data is sent to Google Gemini.
+* **Exporting Data:** You can export your local records as a file on your device via **Settings → Export Data (CSV)**.
+* **Deleting All Data:** You can permanently delete all locally stored cards, house payments, portfolio records, spending breakdowns, pending shared PDF files, and your AI permission at any time via **Settings → Delete All Data**. Uninstalling the Application also removes all local data.
+
+### **Children's Privacy**
+
+The Application is not directed to children under the age of 13 and does not knowingly collect personal information from children.
+
+### **Changes and Contact**
+
+Updates to this Privacy Policy will be published within the Application. If you have questions about privacy, please contact us at `finansisapp@gmail.com`.
+
+Effective date: November 30, 2026
